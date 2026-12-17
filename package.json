@@ -1,0 +1,70 @@
+{
+  "name": "petdex",
+  "version": "1.5.0",
+  "description": "在会话里按 Petdex 的方式找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。 · Petdex catalog know-how for chat: find a pet, install it, publish your own, with the exact commands, prerequisites, rate limits and failure modes.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "petdex",
+    "pets",
+    "mascot",
+    "pixel-art",
+    "catalog",
+    "install"
+  ],
+  "homepage": "https://petdex.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crafter-station/petdex.git",
+    "directory": "packages/petdex-cli"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:petdex/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Petdex 宠物目录",
+          "summary": "找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。",
+          "description": "注册 petdex-pets 技能：把「有没有好看的宠物」「这只怎么装」「提交为什么被拒」变成一次目录检索加一条确切命令。技能只描述上游 CLI 的公开行为与前提，不代持令牌、不发起网络请求。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Petdex 宠物目录",
+              "summary": "找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。",
+              "description": "注册 petdex-pets 技能：把「有没有好看的宠物」「这只怎么装」「提交为什么被拒」变成一次目录检索加一条确切命令。技能只描述上游 CLI 的公开行为与前提，不代持令牌、不发起网络请求。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Petdex 宠物目录",
+      "summary": "找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。",
+      "description": "注册 petdex-pets 技能：把「有没有好看的宠物」「这只怎么装」「提交为什么被拒」变成一次目录检索加一条确切命令。技能只描述上游 CLI 的公开行为与前提，不代持令牌、不发起网络请求。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Petdex 宠物目录",
+          "summary": "找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。",
+          "description": "注册 petdex-pets 技能：把「有没有好看的宠物」「这只怎么装」「提交为什么被拒」变成一次目录检索加一条确切命令。技能只描述上游 CLI 的公开行为与前提，不代持令牌、不发起网络请求。"
+        }
+      }
+    }
+  }
+}

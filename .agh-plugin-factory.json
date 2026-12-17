@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "petdex",
+  "version": "1.5.0",
+  "canonicalId": "npm:petdex@1.5.0",
+  "originRepo": "crafter-station/petdex",
+  "sourceDigest": "sha256:6b0aa4b2c121ac3a67f432b6a56f0b5724403c77a7cc294ff324ee146299253d",
+  "candidateDigest": "sha256:fcc132d419b062a84ce88e5556e05cf376082d1939ca13746117fd60beca3da0",
+  "updatedAt": "2026-12-17T17:27:30.923Z"
+}
